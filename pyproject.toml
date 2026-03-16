@@ -11,5 +11,6 @@ dependencies = [
     "langchain-groq>=1.1.2",
     "langchain-ollama>=1.0.1",
     "langchain-openai>=1.1.11",
+    "langsmith[claude-agent-sdk]>=0.7.17",
     "python-dotenv>=1.2.2",
 ]
